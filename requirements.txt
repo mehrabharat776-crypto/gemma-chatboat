@@ -1,0 +1,5 @@
+streamlit>=1.45.0
+langchain>=1.0.0
+langchain-openrouter>=0.1.0
+python-dotenv>=1.0.1
+
